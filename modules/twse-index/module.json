@@ -1,10 +1,10 @@
 {
   "id": "twse-index",
   "title": "台股加權指數",
-  "subtitle": "11/27 收盤 vs 11/26 收盤",
+  "subtitle": "11/30 收盤 vs 11/27 收盤",
   "type": "delta",
   "status": "published",
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "tags": [
     "每日",
     "股市"
@@ -30,14 +30,13 @@
     "metrics": [
       {
         "label": "加權指數",
-        "current": 39308.08,
-        "previous": 39151.81,
-        "current_label": "11/27 收盤",
-        "previous_label": "11/26 收盤",
+        "current": 41119.55,
+        "previous": 39308.08,
+        "current_label": "11/30 收盤",
+        "previous_label": "11/27 收盤",
         "period_label": "前一交易日",
         "mode": "percent",
         "series": [
-          41040.08,
           40092.11,
           40194.91,
           38426.89,
@@ -46,19 +45,19 @@
           40122.35,
           38195.43,
           39151.81,
-          39308.08
+          39308.08,
+          41119.55
         ]
       },
       {
         "label": "成交金額（億元）",
-        "current": 6946.61,
-        "previous": 8453.37,
-        "current_label": "11/27 收盤",
-        "previous_label": "11/26 收盤",
+        "current": 10444.33,
+        "previous": 6946.61,
+        "current_label": "11/30 收盤",
+        "previous_label": "11/27 收盤",
         "period_label": "前一交易日",
         "mode": "percent",
         "series": [
-          9031.15,
           10128.68,
           10751.74,
           9429.89,
@@ -67,10 +66,11 @@
           4325.6,
           12297.62,
           8453.37,
-          6946.61
+          6946.61,
+          10444.33
         ]
       }
     ]
   },
-  "fetched_at": "2026-11-30 12:34"
+  "fetched_at": "2026-12-01 08:31"
 }
