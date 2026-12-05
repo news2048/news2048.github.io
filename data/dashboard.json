@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04 08:23",
+  "generated_at": "2026-12-05 08:27",
   "count": 10,
   "modules": [
     {
       "id": "weather-taipei",
       "title": "台北氣溫",
-      "subtitle": "臺北測站 12/4 08:00",
+      "subtitle": "臺北測站 12/5 08:00",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tags": [
         "每日",
         "天氣"
@@ -31,32 +31,32 @@
         "unit": "°C",
         "scheme": "thermal",
         "polarity": "neutral",
-        "observed_at": "2026-12-04T08:00:00+08:00",
-        "previous_observed_at": "2026-12-03T08:00:00+08:00",
+        "observed_at": "2026-12-05T08:00:00+08:00",
+        "previous_observed_at": "2026-12-04T08:00:00+08:00",
         "metrics": [
           {
             "label": "目前氣溫",
-            "current": 25,
-            "previous": 20.6,
+            "current": 22.6,
+            "previous": 25,
             "current_label": "目前",
             "previous_label": "昨天同時",
             "mode": "absolute"
           }
         ],
         "context": [
-          "目前濕度 74%（多雲）",
-          "今日暫無含雨時段，未來時段最高降雨機率 10%"
+          "目前濕度 74%（晴）",
+          "今日暫無含雨時段，未來時段最高降雨機率 0%"
         ]
       },
-      "fetched_at": "2026-12-04 08:23"
+      "fetched_at": "2026-12-05 08:27"
     },
     {
       "id": "twse-index",
       "title": "台股加權指數",
-      "subtitle": "12/3 收盤 vs 12/2 收盤",
+      "subtitle": "12/4 收盤 vs 12/3 收盤",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tags": [
         "每日",
         "股市"
@@ -82,35 +82,37 @@
         "metrics": [
           {
             "label": "加權指數",
-            "current": 42043.09,
-            "previous": 41252.01,
-            "current_label": "12/3 收盤",
-            "previous_label": "12/2 收盤",
+            "current": 40963.46,
+            "previous": 42043.09,
+            "current_label": "12/4 收盤",
+            "previous_label": "12/3 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
               41540.04,
               41252.01,
-              42043.09
+              42043.09,
+              40963.46
             ]
           },
           {
             "label": "成交金額（億元）",
-            "current": 7834.12,
-            "previous": 10224.53,
-            "current_label": "12/3 收盤",
-            "previous_label": "12/2 收盤",
+            "current": 8833.72,
+            "previous": 7834.12,
+            "current_label": "12/4 收盤",
+            "previous_label": "12/3 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
               10428.33,
               10224.53,
-              7834.12
+              7834.12,
+              8833.72
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-04 08:23"
+      "fetched_at": "2026-12-05 08:27"
     },
     {
       "id": "cdc-covid-weekly",
@@ -172,10 +174,10 @@
     {
       "id": "cdc-flu-severe-weekly",
       "title": "流感併發重症",
-      "subtitle": "上週病例共 53 案，相較於前三週平均數 ▽24.67",
+      "subtitle": "上週病例共 56 案，相較於前三週平均數 ▽21.67",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tags": [
         "每週",
         "疫情"
@@ -193,7 +195,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 47 週；前三週平均 77.67 案。今年累計 2367 案、累計死亡 596 例。本週（第 48 週）目前 19 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 47 週；前三週平均 77.67 案。今年累計 2380 案、累計死亡 601 例。本週（第 48 週）目前 29 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -201,7 +203,7 @@
         "metrics": [
           {
             "label": "上週確診病例數（第 47 週）",
-            "current": 53,
+            "current": 56,
             "previous": 77.67,
             "current_label": "第 47 週",
             "previous_label": "前三週平均",
@@ -219,12 +221,12 @@
               92,
               63,
               78,
-              53
+              56
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-04 08:23"
+      "fetched_at": "2026-12-05 08:27"
     },
     {
       "id": "lottery-jackpots",
@@ -232,7 +234,7 @@
       "subtitle": "威力彩 × 樂透彩",
       "type": "lottery",
       "status": "published",
-      "updated": "2026-12-04",
+      "updated": "2026-12-05",
       "tags": [
         "每日",
         "彩券"
@@ -266,16 +268,16 @@
           {
             "id": "lotto-649",
             "name": "樂透彩",
-            "amount": 93279224,
+            "amount": 115224246,
             "amount_decimals": 0,
-            "latest_period": 115000110,
-            "latest_draw_date": "2026-12-01",
-            "next_draw_date": "2026-12-04",
+            "latest_period": 115000111,
+            "latest_draw_date": "2026-12-04",
+            "next_draw_date": "2026-12-08",
             "first_prize_winner_count": 0
           }
         ]
       },
-      "fetched_at": "2026-12-04 08:23"
+      "fetched_at": "2026-12-05 08:27"
     },
     {
       "id": "ximending-gay-bar-raid-media-framing",
