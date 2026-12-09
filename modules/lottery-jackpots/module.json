@@ -4,7 +4,7 @@
   "subtitle": "威力彩 × 樂透彩",
   "type": "lottery",
   "status": "published",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "tags": [
     "每日",
     "彩券"
@@ -38,14 +38,14 @@
       {
         "id": "lotto-649",
         "name": "樂透彩",
-        "amount": 115224246,
+        "amount": 139567276,
         "amount_decimals": 0,
-        "latest_period": 115000111,
-        "latest_draw_date": "2026-12-04",
-        "next_draw_date": "2026-12-08",
+        "latest_period": 115000112,
+        "latest_draw_date": "2026-12-08",
+        "next_draw_date": "2026-12-11",
         "first_prize_winner_count": 0
       }
     ]
   },
-  "fetched_at": "2026-12-08 08:24"
+  "fetched_at": "2026-12-09 08:24"
 }

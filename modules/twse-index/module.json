@@ -1,10 +1,10 @@
 {
   "id": "twse-index",
   "title": "台股加權指數",
-  "subtitle": "12/7 收盤 vs 12/4 收盤",
+  "subtitle": "12/8 收盤 vs 12/7 收盤",
   "type": "delta",
   "status": "published",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "tags": [
     "每日",
     "股市"
@@ -30,10 +30,10 @@
     "metrics": [
       {
         "label": "加權指數",
-        "current": 38886.28,
-        "previous": 40963.46,
-        "current_label": "12/7 收盤",
-        "previous_label": "12/4 收盤",
+        "current": 38976.81,
+        "previous": 38886.28,
+        "current_label": "12/8 收盤",
+        "previous_label": "12/7 收盤",
         "period_label": "前一交易日",
         "mode": "percent",
         "series": [
@@ -41,15 +41,16 @@
           41252.01,
           42043.09,
           40963.46,
-          38886.28
+          38886.28,
+          38976.81
         ]
       },
       {
         "label": "成交金額（億元）",
-        "current": 6914.08,
-        "previous": 8833.72,
-        "current_label": "12/7 收盤",
-        "previous_label": "12/4 收盤",
+        "current": 6299.35,
+        "previous": 6914.08,
+        "current_label": "12/8 收盤",
+        "previous_label": "12/7 收盤",
         "period_label": "前一交易日",
         "mode": "percent",
         "series": [
@@ -57,10 +58,11 @@
           10224.53,
           7834.12,
           8833.72,
-          6914.08
+          6914.08,
+          6299.35
         ]
       }
     ]
   },
-  "fetched_at": "2026-12-08 08:24"
+  "fetched_at": "2026-12-09 08:24"
 }
