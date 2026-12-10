@@ -1,10 +1,10 @@
 {
   "id": "weather-taipei",
   "title": "台北氣溫",
-  "subtitle": "臺北測站 12/9 08:00",
+  "subtitle": "臺北測站 12/10 08:00",
   "type": "delta",
   "status": "published",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "tags": [
     "每日",
     "天氣"
@@ -27,22 +27,22 @@
     "unit": "°C",
     "scheme": "thermal",
     "polarity": "neutral",
-    "observed_at": "2026-12-09T08:00:00+08:00",
-    "previous_observed_at": "2026-12-08T08:00:00+08:00",
+    "observed_at": "2026-12-10T08:00:00+08:00",
+    "previous_observed_at": "2026-12-09T08:00:00+08:00",
     "metrics": [
       {
         "label": "目前氣溫",
-        "current": 23.4,
-        "previous": 25.2,
+        "current": 20.2,
+        "previous": 23.4,
         "current_label": "目前",
         "previous_label": "昨天同時",
         "mode": "absolute"
       }
     ],
     "context": [
-      "目前濕度 85%（陰）",
-      "06–09 時短暫陣雨，降雨機率 30%"
+      "目前濕度 91%（陰）",
+      "06–09 時短暫陣雨，降雨機率 80%"
     ]
   },
-  "fetched_at": "2026-12-09 08:24"
+  "fetched_at": "2026-12-10 08:26"
 }
