@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-11 08:30",
+  "generated_at": "2026-12-12 08:24",
   "count": 10,
   "modules": [
     {
       "id": "weather-taipei",
       "title": "台北氣溫",
-      "subtitle": "臺北測站 12/11 08:00",
+      "subtitle": "臺北測站 12/12 08:00",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tags": [
         "每日",
         "天氣"
@@ -31,32 +31,32 @@
         "unit": "°C",
         "scheme": "thermal",
         "polarity": "neutral",
-        "observed_at": "2026-12-11T08:00:00+08:00",
-        "previous_observed_at": "2026-12-10T08:00:00+08:00",
+        "observed_at": "2026-12-12T08:00:00+08:00",
+        "previous_observed_at": "2026-12-11T08:00:00+08:00",
         "metrics": [
           {
             "label": "目前氣溫",
-            "current": 17.9,
-            "previous": 20.2,
+            "current": 19.7,
+            "previous": 17.9,
             "current_label": "目前",
             "previous_label": "昨天同時",
             "mode": "absolute"
           }
         ],
         "context": [
-          "目前濕度 93%（陰有雨）",
-          "06–09 時短暫陣雨，降雨機率 40%"
+          "目前濕度 91%（陰有靄）",
+          "06–09 時短暫陣雨，降雨機率 30%"
         ]
       },
-      "fetched_at": "2026-12-11 08:30"
+      "fetched_at": "2026-12-12 08:24"
     },
     {
       "id": "twse-index",
       "title": "台股加權指數",
-      "subtitle": "12/10 收盤 vs 12/9 收盤",
+      "subtitle": "12/11 收盤 vs 12/10 收盤",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-10",
+      "updated": "2026-12-11",
       "tags": [
         "每日",
         "股市"
@@ -82,10 +82,10 @@
         "metrics": [
           {
             "label": "加權指數",
-            "current": 38880.12,
-            "previous": 38633.29,
-            "current_label": "12/10 收盤",
-            "previous_label": "12/9 收盤",
+            "current": 36814.39,
+            "previous": 38880.12,
+            "current_label": "12/11 收盤",
+            "previous_label": "12/10 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
@@ -96,15 +96,16 @@
               38886.28,
               38976.81,
               38633.29,
-              38880.12
+              38880.12,
+              36814.39
             ]
           },
           {
             "label": "成交金額（億元）",
-            "current": 6063.75,
-            "previous": 5667.31,
-            "current_label": "12/10 收盤",
-            "previous_label": "12/9 收盤",
+            "current": 6196.79,
+            "previous": 6063.75,
+            "current_label": "12/11 收盤",
+            "previous_label": "12/10 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
@@ -115,12 +116,13 @@
               6914.08,
               6299.35,
               5667.31,
-              6063.75
+              6063.75,
+              6196.79
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-11 08:30"
+      "fetched_at": "2026-12-12 08:24"
     },
     {
       "id": "cdc-covid-weekly",
@@ -128,7 +130,7 @@
       "subtitle": "上週病例共 2 案，相較於前三週平均數 ▽2.67",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-10",
+      "updated": "2026-12-12",
       "tags": [
         "每週",
         "疫情"
@@ -146,7 +148,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 48 週；前三週平均 4.67 案。今年累計 838 案、累計死亡 190 例。本週（第 49 週）目前 1 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 48 週；前三週平均 4.67 案。今年累計 839 案、累計死亡 190 例。本週（第 49 週）目前 2 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -177,15 +179,15 @@
           }
         ]
       },
-      "fetched_at": "2026-12-10 08:26"
+      "fetched_at": "2026-12-12 08:24"
     },
     {
       "id": "cdc-flu-severe-weekly",
       "title": "流感併發重症",
-      "subtitle": "上週病例共 65 案，相較於前三週平均數 ▽2.33",
+      "subtitle": "上週病例共 69 案，相較於前三週平均數 △1.33",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tags": [
         "每週",
         "疫情"
@@ -203,7 +205,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 48 週；前三週平均 67.33 案。今年累計 2437 案、累計死亡 614 例。本週（第 49 週）目前 16 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 48 週；前三週平均 67.67 案。今年累計 2444 案、累計死亡 617 例。本週（第 49 週）目前 18 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -211,8 +213,8 @@
         "metrics": [
           {
             "label": "上週確診病例數（第 48 週）",
-            "current": 65,
-            "previous": 67.33,
+            "current": 69,
+            "previous": 67.67,
             "current_label": "第 48 週",
             "previous_label": "前三週平均",
             "period_label": "前一週",
@@ -227,14 +229,14 @@
               115,
               92,
               64,
-              78,
+              79,
               60,
-              65
+              69
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-11 08:30"
+      "fetched_at": "2026-12-12 08:24"
     },
     {
       "id": "lottery-jackpots",
@@ -242,7 +244,7 @@
       "subtitle": "威力彩 × 樂透彩",
       "type": "lottery",
       "status": "published",
-      "updated": "2026-12-11",
+      "updated": "2026-12-12",
       "tags": [
         "每日",
         "彩券"
@@ -276,16 +278,16 @@
           {
             "id": "lotto-649",
             "name": "樂透彩",
-            "amount": 139567276,
+            "amount": 164995288,
             "amount_decimals": 0,
-            "latest_period": 115000112,
-            "latest_draw_date": "2026-12-08",
-            "next_draw_date": "2026-12-11",
+            "latest_period": 115000113,
+            "latest_draw_date": "2026-12-11",
+            "next_draw_date": "2026-12-15",
             "first_prize_winner_count": 0
           }
         ]
       },
-      "fetched_at": "2026-12-11 08:30"
+      "fetched_at": "2026-12-12 08:24"
     },
     {
       "id": "ximending-gay-bar-raid-media-framing",
