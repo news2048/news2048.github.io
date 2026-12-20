@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-19 08:28",
+  "generated_at": "2026-12-20 08:21",
   "count": 10,
   "modules": [
     {
       "id": "weather-taipei",
       "title": "台北氣溫",
-      "subtitle": "臺北測站 12/19 08:00",
+      "subtitle": "臺北測站 12/20 08:00",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tags": [
         "每日",
         "天氣"
@@ -31,24 +31,24 @@
         "unit": "°C",
         "scheme": "thermal",
         "polarity": "neutral",
-        "observed_at": "2026-12-19T08:00:00+08:00",
-        "previous_observed_at": "2026-12-18T08:00:00+08:00",
+        "observed_at": "2026-12-20T08:00:00+08:00",
+        "previous_observed_at": "2026-12-19T08:00:00+08:00",
         "metrics": [
           {
             "label": "目前氣溫",
-            "current": 20.5,
-            "previous": 22.1,
+            "current": 14.1,
+            "previous": 20.5,
             "current_label": "目前",
             "previous_label": "昨天同時",
             "mode": "absolute"
           }
         ],
         "context": [
-          "目前濕度 87%（陰）",
-          "12–15 時短暫陣雨，降雨機率 30%"
+          "目前濕度 93%（陰有靄）",
+          "06–09 時陣雨，降雨機率 100%"
         ]
       },
-      "fetched_at": "2026-12-19 08:28"
+      "fetched_at": "2026-12-20 08:21"
     },
     {
       "id": "twse-index",
@@ -129,10 +129,10 @@
     {
       "id": "cdc-covid-weekly",
       "title": "新冠併發重症",
-      "subtitle": "上週病例共 2 案，相較於前三週平均數 ▽2",
+      "subtitle": "上週病例共 0 案，相較於前三週平均數 ▽2.33",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tags": [
         "每週",
         "疫情"
@@ -150,22 +150,21 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 49 週；前三週平均 4 案。今年累計 839 案、累計死亡 191 例。本週（第 50 週）目前 0 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 50 週；前三週平均 2.33 案。今年累計 839 案、累計死亡 191 例。本週（第 51 週）目前 0 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
         "polarity": "higher-is-bad",
         "metrics": [
           {
-            "label": "上週確診病例數（第 49 週）",
-            "current": 2,
-            "previous": 4.0,
-            "current_label": "第 49 週",
+            "label": "上週確診病例數（第 50 週）",
+            "current": 0,
+            "previous": 2.33,
+            "current_label": "第 50 週",
             "previous_label": "前三週平均",
             "period_label": "前一週",
             "mode": "absolute",
             "series": [
-              33,
               30,
               20,
               25,
@@ -176,20 +175,21 @@
               7,
               3,
               2,
-              2
+              2,
+              0
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-19 08:28"
+      "fetched_at": "2026-12-20 08:21"
     },
     {
       "id": "cdc-flu-severe-weekly",
       "title": "流感併發重症",
-      "subtitle": "上週病例共 52 案，相較於前三週平均數 ▽18",
+      "subtitle": "上週病例共 17 案，相較於前三週平均數 ▽44",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-19",
+      "updated": "2026-12-20",
       "tags": [
         "每週",
         "疫情"
@@ -207,22 +207,21 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 49 週；前三週平均 70 案。今年累計 2497 案、累計死亡 632 例。本週（第 50 週）目前 17 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 50 週；前三週平均 61 案。今年累計 2497 案、累計死亡 634 例。本週（第 51 週）目前 0 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
         "polarity": "higher-is-bad",
         "metrics": [
           {
-            "label": "上週確診病例數（第 49 週）",
-            "current": 52,
-            "previous": 70.0,
-            "current_label": "第 49 週",
+            "label": "上週確診病例數（第 50 週）",
+            "current": 17,
+            "previous": 61.0,
+            "current_label": "第 50 週",
             "previous_label": "前三週平均",
             "period_label": "前一週",
             "mode": "absolute",
             "series": [
-              165,
               159,
               160,
               130,
@@ -233,12 +232,13 @@
               79,
               60,
               71,
-              52
+              52,
+              17
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-19 08:28"
+      "fetched_at": "2026-12-20 08:21"
     },
     {
       "id": "lottery-jackpots",
