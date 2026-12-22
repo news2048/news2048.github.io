@@ -1,22 +1,25 @@
 {
-  "generated_at": "2026-12-21 08:26:40",
+  "generated_at": "2026-12-22 08:28:16",
   "timezone": "Asia/Taipei",
   "daily_check_time": "08:10",
   "last_run": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "status": "success",
-    "summary": "完成 4 個應執行 job；1 個模組有新資料",
-    "started_at": "2026-12-21 08:26:39",
-    "finished_at": "2026-12-21 08:26:40",
+    "summary": "完成 4 個應執行 job；4 個模組有新資料",
+    "started_at": "2026-12-22 08:28:15",
+    "finished_at": "2026-12-22 08:28:16",
     "duration_seconds": 1.78,
     "changed_modules": [
+      "cdc-flu-severe-weekly",
+      "lottery-jackpots",
+      "twse-index",
       "weather-taipei"
     ],
     "build": {
       "status": "success",
-      "duration_seconds": 0.04,
+      "duration_seconds": 0.05,
       "return_code": 0,
-      "output_tail": "✓ 已寫出 data/dashboard.json：10 個模組\n  📌 [delta   ] weather-taipei               2026-12-21\n  📌 [delta   ] twse-index                   2026-12-18\n  📌 [delta   ] cdc-covid-weekly             2026-12-20\n  📌 [delta   ] cdc-flu-severe-weekly        2026-12-20\n  📌 [lottery ] lottery-jackpots             2026-12-19\n     [compare ] ximending-gay-bar-raid-media-framing 2026-10-09\n     [compare ] universal-cash-media-framing 2026-08-18\n     [compare ] fu-kunchi-absence            2026-08-12\n     [list    ] yt-topics-daily              2026-08-12\n     [note    ] editor-note                  2026-08-12"
+      "output_tail": "✓ 已寫出 data/dashboard.json：10 個模組\n  📌 [delta   ] weather-taipei               2026-12-22\n  📌 [delta   ] twse-index                   2026-12-21\n  📌 [delta   ] cdc-covid-weekly             2026-12-20\n  📌 [delta   ] cdc-flu-severe-weekly        2026-12-22\n  📌 [lottery ] lottery-jackpots             2026-12-22\n     [compare ] ximending-gay-bar-raid-media-framing 2026-10-09\n     [compare ] universal-cash-media-framing 2026-08-18\n     [compare ] fu-kunchi-absence            2026-08-12\n     [list    ] yt-topics-daily              2026-08-12\n     [note    ] editor-note                  2026-08-12"
     }
   },
   "jobs": [
@@ -31,9 +34,9 @@
       "due_today": true,
       "forced": false,
       "status": "success",
-      "started_at": "2026-12-21 08:26:39",
-      "finished_at": "2026-12-21 08:26:39",
-      "duration_seconds": 0.48,
+      "started_at": "2026-12-22 08:28:15",
+      "finished_at": "2026-12-22 08:28:15",
+      "duration_seconds": 0.53,
       "changed_modules": [
         "weather-taipei"
       ],
@@ -53,14 +56,14 @@
       "due_today": true,
       "forced": false,
       "status": "success",
-      "started_at": "2026-12-21 08:26:39",
-      "finished_at": "2026-12-21 08:26:39",
-      "duration_seconds": 0.21,
-      "changed_modules": [],
-      "unchanged_modules": [
+      "started_at": "2026-12-22 08:28:15",
+      "finished_at": "2026-12-22 08:28:15",
+      "duration_seconds": 0.15,
+      "changed_modules": [
         "lottery-jackpots"
       ],
-      "message": "來源內容未變，模組檔保持不動",
+      "unchanged_modules": [],
+      "message": "更新 1 個模組：lottery-jackpots",
       "output_tail": "✓ 已更新 modules/lottery-jackpots/module.json",
       "return_code": 0
     },
@@ -76,16 +79,17 @@
       "due_today": true,
       "forced": false,
       "status": "success",
-      "started_at": "2026-12-21 08:26:39",
-      "finished_at": "2026-12-21 08:26:40",
-      "duration_seconds": 0.88,
-      "changed_modules": [],
-      "unchanged_modules": [
-        "cdc-covid-weekly",
+      "started_at": "2026-12-22 08:28:15",
+      "finished_at": "2026-12-22 08:28:16",
+      "duration_seconds": 0.86,
+      "changed_modules": [
         "cdc-flu-severe-weekly"
       ],
-      "message": "來源內容未變，模組檔保持不動",
-      "output_tail": "✓ 新冠併發重症　上週病例共 0 案，相較於前三週平均數 ▽2.33\n    最近一例發病日 2026/12/09／前三週平均 2.33／近 12 週 [30, 20, 25, 8, 11, 2, 4, 7, 3, 2, 2, 0]\n✓ 流感併發重症　上週病例共 17 案，相較於前三週平均數 ▽44\n    最近一例發病日 2026/12/18／前三週平均 61／近 12 週 [159, 160, 130, 116, 115, 92, 64, 79, 60, 71, 52, 17]\n\n--- 可直接複製的一句話 ---\n新冠併發重症：上週病例共 0 案，相較於前三週平均數 ▽2.33\n流感併發重症：上週病例共 17 案，相較於前三週平均數 ▽44",
+      "unchanged_modules": [
+        "cdc-covid-weekly"
+      ],
+      "message": "更新 1 個模組：cdc-flu-severe-weekly",
+      "output_tail": "✓ 新冠併發重症　上週病例共 0 案，相較於前三週平均數 ▽2.33\n    最近一例發病日 2026/12/09／前三週平均 2.33／近 12 週 [30, 20, 25, 8, 11, 2, 4, 7, 3, 2, 2, 0]\n✓ 流感併發重症　上週病例共 32 案，相較於前三週平均數 ▽29.67\n    最近一例發病日 2026/12/20／前三週平均 61.67／近 12 週 [159, 160, 130, 116, 115, 92, 64, 79, 60, 71, 54, 32]\n\n--- 可直接複製的一句話 ---\n新冠併發重症：上週病例共 0 案，相較於前三週平均數 ▽2.33\n流感併發重症：上週病例共 32 案，相較於前三週平均數 ▽29.67",
       "return_code": 0
     },
     {
@@ -99,48 +103,54 @@
       "due_today": true,
       "forced": false,
       "status": "success",
-      "started_at": "2026-12-21 08:26:40",
-      "finished_at": "2026-12-21 08:26:40",
-      "duration_seconds": 0.16,
-      "changed_modules": [],
-      "unchanged_modules": [
+      "started_at": "2026-12-22 08:28:16",
+      "finished_at": "2026-12-22 08:28:16",
+      "duration_seconds": 0.18,
+      "changed_modules": [
         "twse-index"
       ],
-      "message": "來源內容未變，模組檔保持不動",
-      "output_tail": "✓ 已更新 modules/twse-index/module.json（資料日 2026-12-18）",
+      "unchanged_modules": [],
+      "message": "更新 1 個模組：twse-index",
+      "output_tail": "✓ 已更新 modules/twse-index/module.json（資料日 2026-12-21）",
       "return_code": 0
     }
   ],
   "job_history": {
     "lottery-results": {
-      "last_attempt_at": "2026-12-21 08:26:39",
+      "last_attempt_at": "2026-12-22 08:28:15",
       "last_status": "success",
-      "last_message": "來源內容未變，模組檔保持不動",
-      "last_changed_modules": [],
-      "last_success_at": "2026-12-21 08:26:39"
+      "last_message": "更新 1 個模組：lottery-jackpots",
+      "last_changed_modules": [
+        "lottery-jackpots"
+      ],
+      "last_success_at": "2026-12-22 08:28:15"
     },
     "weather-daily": {
-      "last_attempt_at": "2026-12-21 08:26:39",
+      "last_attempt_at": "2026-12-22 08:28:15",
       "last_status": "success",
       "last_message": "更新 1 個模組：weather-taipei",
       "last_changed_modules": [
         "weather-taipei"
       ],
-      "last_success_at": "2026-12-21 08:26:39"
+      "last_success_at": "2026-12-22 08:28:15"
     },
     "nidss-weekly": {
-      "last_attempt_at": "2026-12-21 08:26:40",
+      "last_attempt_at": "2026-12-22 08:28:16",
       "last_status": "success",
-      "last_message": "來源內容未變，模組檔保持不動",
-      "last_changed_modules": [],
-      "last_success_at": "2026-12-21 08:26:40"
+      "last_message": "更新 1 個模組：cdc-flu-severe-weekly",
+      "last_changed_modules": [
+        "cdc-flu-severe-weekly"
+      ],
+      "last_success_at": "2026-12-22 08:28:16"
     },
     "twse-daily": {
-      "last_attempt_at": "2026-12-21 08:26:40",
+      "last_attempt_at": "2026-12-22 08:28:16",
       "last_status": "success",
-      "last_message": "來源內容未變，模組檔保持不動",
-      "last_changed_modules": [],
-      "last_success_at": "2026-12-21 08:26:40"
+      "last_message": "更新 1 個模組：twse-index",
+      "last_changed_modules": [
+        "twse-index"
+      ],
+      "last_success_at": "2026-12-22 08:28:16"
     }
   },
   "modules": [
@@ -157,7 +167,7 @@
       "decision": "已檢查，來源未變",
       "updated": "2026-12-20",
       "fetched_at": "2026-12-20 08:21",
-      "last_automation_success": "2026-12-21 08:26:40"
+      "last_automation_success": "2026-12-22 08:28:16"
     },
     {
       "id": "cdc-flu-severe-weekly",
@@ -169,10 +179,10 @@
       "cadence": "每日 08:10 檢查；避開 NIDSS 清晨更新前的舊快照",
       "reason": "由 NIDSS 疫情週報 job 管理",
       "job_id": "nidss-weekly",
-      "decision": "已檢查，來源未變",
-      "updated": "2026-12-20",
-      "fetched_at": "2026-12-20 08:21",
-      "last_automation_success": "2026-12-21 08:26:40"
+      "decision": "已更新",
+      "updated": "2026-12-22",
+      "fetched_at": "2026-12-22 08:28",
+      "last_automation_success": "2026-12-22 08:28:16"
     },
     {
       "id": "editor-note",
@@ -214,10 +224,10 @@
       "cadence": "每日 08:10 檢查；有新開獎結果才更新",
       "reason": "由 台彩累積獎金 job 管理",
       "job_id": "lottery-results",
-      "decision": "已檢查，來源未變",
-      "updated": "2026-12-19",
-      "fetched_at": "2026-12-19 08:28",
-      "last_automation_success": "2026-12-21 08:26:39"
+      "decision": "已更新",
+      "updated": "2026-12-22",
+      "fetched_at": "2026-12-22 08:28",
+      "last_automation_success": "2026-12-22 08:28:15"
     },
     {
       "id": "twse-index",
@@ -229,10 +239,10 @@
       "cadence": "每日 08:10 檢查；有新的交易日收盤資料才更新",
       "reason": "由 台股加權指數 job 管理",
       "job_id": "twse-daily",
-      "decision": "已檢查，來源未變",
-      "updated": "2026-12-18",
-      "fetched_at": "2026-12-19 08:28",
-      "last_automation_success": "2026-12-21 08:26:40"
+      "decision": "已更新",
+      "updated": "2026-12-21",
+      "fetched_at": "2026-12-22 08:28",
+      "last_automation_success": "2026-12-22 08:28:16"
     },
     {
       "id": "universal-cash-media-framing",
@@ -260,9 +270,9 @@
       "reason": "由 臺北氣象 job 管理",
       "job_id": "weather-daily",
       "decision": "已更新",
-      "updated": "2026-12-21",
-      "fetched_at": "2026-12-21 08:26",
-      "last_automation_success": "2026-12-21 08:26:39"
+      "updated": "2026-12-22",
+      "fetched_at": "2026-12-22 08:28",
+      "last_automation_success": "2026-12-22 08:28:15"
     },
     {
       "id": "ximending-gay-bar-raid-media-framing",
@@ -297,19 +307,19 @@
   ],
   "log_file": "/Users/jirlong/Library/Logs/news2048-automation.log",
   "log_tail": [
-    "[START] 2026-12-20 08:21:10 每日 08:10 自動化檢查（日期 2026-12-20）",
-    "[SUCCESS] 2026-12-20 08:21:11 臺北氣象：更新 1 個模組：weather-taipei（0.39 秒）",
-    "[SUCCESS] 2026-12-20 08:21:11 台彩累積獎金：來源內容未變，模組檔保持不動（0.23 秒）",
-    "[SUCCESS] 2026-12-20 08:21:12 NIDSS 疫情週報：更新 2 個模組：cdc-covid-weekly、cdc-flu-severe-weekly（0.96 秒）",
-    "[SUCCESS] 2026-12-20 08:21:12 台股加權指數：來源內容未變，模組檔保持不動（0.15 秒）",
-    "[SUCCESS] 2026-12-20 08:21:12 dashboard build 完成：3 個模組有新資料",
-    "[SUCCESS] 2026-12-20 08:21:12 完成 4 個應執行 job；3 個模組有新資料",
     "[START] 2026-12-21 08:26:39 每日 08:10 自動化檢查（日期 2026-12-21）",
     "[SUCCESS] 2026-12-21 08:26:39 臺北氣象：更新 1 個模組：weather-taipei（0.48 秒）",
     "[SUCCESS] 2026-12-21 08:26:39 台彩累積獎金：來源內容未變，模組檔保持不動（0.21 秒）",
     "[SUCCESS] 2026-12-21 08:26:40 NIDSS 疫情週報：來源內容未變，模組檔保持不動（0.88 秒）",
     "[SUCCESS] 2026-12-21 08:26:40 台股加權指數：來源內容未變，模組檔保持不動（0.16 秒）",
     "[SUCCESS] 2026-12-21 08:26:40 dashboard build 完成：1 個模組有新資料",
-    "[SUCCESS] 2026-12-21 08:26:40 完成 4 個應執行 job；1 個模組有新資料"
+    "[SUCCESS] 2026-12-21 08:26:40 完成 4 個應執行 job；1 個模組有新資料",
+    "[START] 2026-12-22 08:28:15 每日 08:10 自動化檢查（日期 2026-12-22）",
+    "[SUCCESS] 2026-12-22 08:28:15 臺北氣象：更新 1 個模組：weather-taipei（0.53 秒）",
+    "[SUCCESS] 2026-12-22 08:28:15 台彩累積獎金：更新 1 個模組：lottery-jackpots（0.15 秒）",
+    "[SUCCESS] 2026-12-22 08:28:16 NIDSS 疫情週報：更新 1 個模組：cdc-flu-severe-weekly（0.86 秒）",
+    "[SUCCESS] 2026-12-22 08:28:16 台股加權指數：更新 1 個模組：twse-index（0.18 秒）",
+    "[SUCCESS] 2026-12-22 08:28:16 dashboard build 完成：4 個模組有新資料",
+    "[SUCCESS] 2026-12-22 08:28:16 完成 4 個應執行 job；4 個模組有新資料"
   ]
 }
