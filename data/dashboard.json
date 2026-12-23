@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22 08:28",
+  "generated_at": "2026-12-23 08:28",
   "count": 10,
   "modules": [
     {
       "id": "weather-taipei",
       "title": "台北氣溫",
-      "subtitle": "臺北測站 12/22 08:00",
+      "subtitle": "臺北測站 12/23 08:00",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "tags": [
         "每日",
         "天氣"
@@ -31,32 +31,32 @@
         "unit": "°C",
         "scheme": "thermal",
         "polarity": "neutral",
-        "observed_at": "2026-12-22T08:00:00+08:00",
-        "previous_observed_at": "2026-12-21T08:00:00+08:00",
+        "observed_at": "2026-12-23T08:00:00+08:00",
+        "previous_observed_at": "2026-12-22T08:00:00+08:00",
         "metrics": [
           {
             "label": "目前氣溫",
-            "current": 17.5,
-            "previous": 14.8,
+            "current": 21.7,
+            "previous": 17.5,
             "current_label": "目前",
             "previous_label": "昨天同時",
             "mode": "absolute"
           }
         ],
         "context": [
-          "目前濕度 74%（多雲）",
+          "目前濕度 73%（陰）",
           "今日暫無含雨時段，未來時段最高降雨機率 20%"
         ]
       },
-      "fetched_at": "2026-12-22 08:28"
+      "fetched_at": "2026-12-23 08:28"
     },
     {
       "id": "twse-index",
       "title": "台股加權指數",
-      "subtitle": "12/21 收盤 vs 12/18 收盤",
+      "subtitle": "12/22 收盤 vs 12/21 收盤",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "tags": [
         "每日",
         "股市"
@@ -82,14 +82,13 @@
         "metrics": [
           {
             "label": "加權指數",
-            "current": 39520.69,
-            "previous": 38437.38,
-            "current_label": "12/21 收盤",
-            "previous_label": "12/18 收盤",
+            "current": 38667.49,
+            "previous": 39520.69,
+            "current_label": "12/22 收盤",
+            "previous_label": "12/21 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
-              38976.81,
               38633.29,
               38880.12,
               36814.39,
@@ -98,19 +97,19 @@
               36866.52,
               38267.23,
               38437.38,
-              39520.69
+              39520.69,
+              38667.49
             ]
           },
           {
             "label": "成交金額（億元）",
-            "current": 7536.53,
-            "previous": 10597.04,
-            "current_label": "12/21 收盤",
-            "previous_label": "12/18 收盤",
+            "current": 7313.93,
+            "previous": 7536.53,
+            "current_label": "12/22 收盤",
+            "previous_label": "12/21 收盤",
             "period_label": "前一交易日",
             "mode": "percent",
             "series": [
-              6299.35,
               5667.31,
               6063.75,
               6196.79,
@@ -119,12 +118,13 @@
               8955.45,
               7648.65,
               10597.04,
-              7536.53
+              7536.53,
+              7313.93
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-22 08:28"
+      "fetched_at": "2026-12-23 08:28"
     },
     {
       "id": "cdc-covid-weekly",
@@ -132,7 +132,7 @@
       "subtitle": "上週病例共 0 案，相較於前三週平均數 ▽2.33",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-20",
+      "updated": "2026-12-23",
       "tags": [
         "每週",
         "疫情"
@@ -150,7 +150,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 50 週；前三週平均 2.33 案。今年累計 839 案、累計死亡 191 例。本週（第 51 週）目前 0 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 50 週；前三週平均 2.33 案。今年累計 840 案、累計死亡 191 例。本週（第 51 週）目前 1 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -181,15 +181,15 @@
           }
         ]
       },
-      "fetched_at": "2026-12-20 08:21"
+      "fetched_at": "2026-12-23 08:28"
     },
     {
       "id": "cdc-flu-severe-weekly",
       "title": "流感併發重症",
-      "subtitle": "上週病例共 32 案，相較於前三週平均數 ▽29.67",
+      "subtitle": "上週病例共 43 案，相較於前三週平均數 ▽19.33",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "tags": [
         "每週",
         "疫情"
@@ -207,7 +207,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 50 週；前三週平均 61.67 案。今年累計 2516 案、累計死亡 634 例。本週（第 51 週）目前 2 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 50 週；前三週平均 62.33 案。今年累計 2535 案、累計死亡 641 例。本週（第 51 週）目前 8 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -215,8 +215,8 @@
         "metrics": [
           {
             "label": "上週確診病例數（第 50 週）",
-            "current": 32,
-            "previous": 61.67,
+            "current": 43,
+            "previous": 62.33,
             "current_label": "第 50 週",
             "previous_label": "前三週平均",
             "period_label": "前一週",
@@ -231,14 +231,14 @@
               64,
               79,
               60,
-              71,
-              54,
-              32
+              72,
+              55,
+              43
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-22 08:28"
+      "fetched_at": "2026-12-23 08:28"
     },
     {
       "id": "lottery-jackpots",
@@ -246,7 +246,7 @@
       "subtitle": "威力彩 × 樂透彩",
       "type": "lottery",
       "status": "published",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "tags": [
         "每日",
         "彩券"
@@ -280,16 +280,16 @@
           {
             "id": "lotto-649",
             "name": "樂透彩",
-            "amount": 58216599,
+            "amount": 134970498,
             "amount_decimals": 0,
-            "latest_period": 115000115,
-            "latest_draw_date": "2026-12-18",
-            "next_draw_date": "2026-12-22",
-            "first_prize_winner_count": 0
+            "latest_period": 115000116,
+            "latest_draw_date": "2026-12-22",
+            "next_draw_date": "2026-12-25",
+            "first_prize_winner_count": 1
           }
         ]
       },
-      "fetched_at": "2026-12-22 08:28"
+      "fetched_at": "2026-12-23 08:28"
     },
     {
       "id": "ximending-gay-bar-raid-media-framing",
