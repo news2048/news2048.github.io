@@ -4,7 +4,7 @@
   "subtitle": "威力彩 × 樂透彩",
   "type": "lottery",
   "status": "published",
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "tags": [
     "每日",
     "彩券"
@@ -28,11 +28,11 @@
       {
         "id": "super-lotto-638",
         "name": "威力彩",
-        "amount": 206291376,
+        "amount": 226062135,
         "amount_decimals": 1,
-        "latest_period": 115000102,
-        "latest_draw_date": "2026-12-21",
-        "next_draw_date": "2026-12-24",
+        "latest_period": 115000103,
+        "latest_draw_date": "2026-12-24",
+        "next_draw_date": "2026-12-28",
         "first_prize_winner_count": 0
       },
       {
@@ -47,5 +47,5 @@
       }
     ]
   },
-  "fetched_at": "2026-12-23 08:28"
+  "fetched_at": "2026-12-25 08:30"
 }
