@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25 08:30",
+  "generated_at": "2026-12-26 08:23",
   "count": 10,
   "modules": [
     {
       "id": "weather-taipei",
       "title": "台北氣溫",
-      "subtitle": "臺北測站 12/25 08:00",
+      "subtitle": "臺北測站 12/26 08:00",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tags": [
         "每日",
         "天氣"
@@ -31,12 +31,12 @@
         "unit": "°C",
         "scheme": "thermal",
         "polarity": "neutral",
-        "observed_at": "2026-12-25T08:00:00+08:00",
-        "previous_observed_at": "2026-12-24T08:00:00+08:00",
+        "observed_at": "2026-12-26T08:00:00+08:00",
+        "previous_observed_at": "2026-12-25T08:00:00+08:00",
         "metrics": [
           {
             "label": "目前氣溫",
-            "current": 21.8,
+            "current": 11,
             "previous": 21.8,
             "current_label": "目前",
             "previous_label": "昨天同時",
@@ -44,11 +44,11 @@
           }
         ],
         "context": [
-          "目前濕度 83%（陰）",
-          "06–09 時短暫雨，降雨機率 40%"
+          "目前濕度 88%（陰有雨）",
+          "06–09 時短暫雨，降雨機率 60%"
         ]
       },
-      "fetched_at": "2026-12-25 08:30"
+      "fetched_at": "2026-12-26 08:23"
     },
     {
       "id": "twse-index",
@@ -186,10 +186,10 @@
     {
       "id": "cdc-flu-severe-weekly",
       "title": "流感併發重症",
-      "subtitle": "上週病例共 58 案，相較於前三週平均數 ▽4.33",
+      "subtitle": "上週病例共 59 案，相較於前三週平均數 ▽3.33",
       "type": "delta",
       "status": "published",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tags": [
         "每週",
         "疫情"
@@ -207,7 +207,7 @@
         "by": "",
         "at": ""
       },
-      "note": "上週為 2026 年第 50 週；前三週平均 62.33 案。今年累計 2569 案、累計死亡 646 例。本週（第 51 週）目前 27 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
+      "note": "上週為 2026 年第 50 週；前三週平均 62.33 案。今年累計 2571 案、累計死亡 651 例。本週（第 51 週）目前 28 案，週未過完不宜比較。疾管署資料依發病日統計且會回溯校正，最近幾週數字通常偏低估。",
       "data": {
         "unit": "案",
         "scheme": "semantic",
@@ -215,7 +215,7 @@
         "metrics": [
           {
             "label": "上週確診病例數（第 50 週）",
-            "current": 58,
+            "current": 59,
             "previous": 62.33,
             "current_label": "第 50 週",
             "previous_label": "前三週平均",
@@ -233,12 +233,12 @@
               60,
               72,
               55,
-              58
+              59
             ]
           }
         ]
       },
-      "fetched_at": "2026-12-25 08:30"
+      "fetched_at": "2026-12-26 08:23"
     },
     {
       "id": "lottery-jackpots",
@@ -246,7 +246,7 @@
       "subtitle": "威力彩 × 樂透彩",
       "type": "lottery",
       "status": "published",
-      "updated": "2026-12-25",
+      "updated": "2026-12-26",
       "tags": [
         "每日",
         "彩券"
@@ -280,16 +280,16 @@
           {
             "id": "lotto-649",
             "name": "樂透彩",
-            "amount": 134970498,
+            "amount": 51720256,
             "amount_decimals": 0,
-            "latest_period": 115000116,
-            "latest_draw_date": "2026-12-22",
-            "next_draw_date": "2026-12-25",
-            "first_prize_winner_count": 1
+            "latest_period": 115000117,
+            "latest_draw_date": "2026-12-25",
+            "next_draw_date": "2026-12-29",
+            "first_prize_winner_count": 0
           }
         ]
       },
-      "fetched_at": "2026-12-25 08:30"
+      "fetched_at": "2026-12-26 08:23"
     },
     {
       "id": "ximending-gay-bar-raid-media-framing",
