@@ -1,10 +1,10 @@
 {
   "id": "weather-taipei",
   "title": "台北氣溫",
-  "subtitle": "臺北測站 1/1 08:00",
+  "subtitle": "臺北測站 1/2 08:00",
   "type": "delta",
   "status": "published",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "tags": [
     "每日",
     "天氣"
@@ -27,22 +27,22 @@
     "unit": "°C",
     "scheme": "thermal",
     "polarity": "neutral",
-    "observed_at": "2027-01-01T08:00:00+08:00",
-    "previous_observed_at": "2026-12-31T08:00:00+08:00",
+    "observed_at": "2027-01-02T08:00:00+08:00",
+    "previous_observed_at": "2027-01-01T08:00:00+08:00",
     "metrics": [
       {
         "label": "目前氣溫",
-        "current": 13.6,
-        "previous": 18,
+        "current": 13.1,
+        "previous": 13.6,
         "current_label": "目前",
         "previous_label": "昨天同時",
         "mode": "absolute"
       }
     ],
     "context": [
-      "目前濕度 70%（陰）",
-      "06–09 時短暫雨，降雨機率 80%"
+      "目前濕度 74%（陰）",
+      "06–09 時短暫雨，降雨機率 60%"
     ]
   },
-  "fetched_at": "2027-01-01 08:29"
+  "fetched_at": "2027-01-02 08:21"
 }
